@@ -5,7 +5,7 @@ categories: [movies]
 tags: []
 ---     
 
-*It's time for the big city girl to travel back to her holiday themed town to save her family's Christmas tree farm/bakery/coffee shop/bookstore and fall in love with the rugged reindeer trainer lumberjack.*      
+*It's time for the big city girl to travel back to her holiday themed town to save her family's Christmas tree farm and fall in love with the rugged reindeer trainer lumberjack.*      
 
 ## The Goal    
 *It's a Hallmark Christmas!*   
