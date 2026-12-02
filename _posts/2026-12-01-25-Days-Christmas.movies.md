@@ -5,7 +5,7 @@ categories: [movies]
 tags: []
 ---     
 
-*It's time for the big city girl to travel back to her holiday themed town to save her family's Christmas tree farm and fall in love with the rugged reindeer trainer lumberjack.*      
+*Time for the big city girl to travel back to her holiday home town to save her family's Christmas tree farm and fall in love with the rugged reindeer trainer lumberjack.*        
 
 ## The Goal    
 My goal is to watch a new to me Christmas movie, specifically Hallmark (or Hallmark adjacent) film. This means cringe and all (pray for me). I will experience at least 25 days of cheesy, predictable festively-themed lines. Afterwards, I will follow a similar format that I used in my [31 Days of Halloween](/_posts/2026-10-01-31-Days-Halloween.movies.md) blog! I will do my best not to spoil the movie, so that you may enjoy it too... in all its predictable glory. ✨          
