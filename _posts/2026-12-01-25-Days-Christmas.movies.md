@@ -65,7 +65,7 @@ So cozy up, grab your cocoa, and let's talk about these holiday movies because i
 **🗓️ Release Year:** 2026           
 **🍿 MPA Rating:** TV 14                
 **⌚ Duration:** 96 Minutes   
-**💾 Genre:** Romance
+**💾 Genre:** Romance     
 **📺 Where I Watched:** Hulu       
                     
 **📝 IMDB Description:** Follows Christina Walker, a successful shop owner who has devoted her energy to her career at the expense of her dating life, as she goes on 12 dates in the 12 weeks leading up to Christmas hoping to find Mr. Right. [See Full IMDB Page](https://www.imdb.com/title/tt39219651/?ref_=fn_t_1)       
