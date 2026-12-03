@@ -60,6 +60,59 @@ So cozy up, grab your cocoa, and let's talk about these holiday movies because i
 
 **🎞️Total Duration Watched:** 86 Minutes  
 
+## Day 2: December 2nd   
+**🎥 Movie:** The 12 Dates of Christmas       
+**🗓️ Release Year:** 2026           
+**🍿 MPA Rating:** TV 14                
+**⌚ Duration:** 96 Minutes   
+**💾 Genre:** Romance
+**📺 Where I Watched:** Hulu       
+                    
+**📝 IMDB Description:** Follows Christina Walker, a successful shop owner who has devoted her energy to her career at the expense of her dating life, as she goes on 12 dates in the 12 weeks leading up to Christmas hoping to find Mr. Right. [See Full IMDB Page](https://www.imdb.com/title/tt39219651/?ref_=fn_t_1)       
+              
+**🎬 Letterboxd Review:** Okay I loved this. I enjoyed all the dates that she goes on. There are some ~unique~ characters, and it really highlights the woes of modern dating. I also love you can tell it’s a small town because she goes on dates at the same rotation of places. I enjoyed how “real” it felt. It was filmed onsite primarily in Clinton, MS!      
+
+I really loved Lucy Hale’s character, Christina, and her best friend Molly. Christina is so sarcastic, and I love it. They got along so well together, and Molly just wanted the best for her best friend.        
+
+Christina’s family dynamic felt real. All of her family was up in her business, but you could tell they all care about each other. They had good banter and chemistry. ✨                
+
+As a hopeless romantic, I don’t want to touch a dating app after watching this lmao.        
+
+Aria and Ezra back together without the predatory background of PLL 💀             
+
+Not really a spoiler: I wish we saw a little bit more between Christina and Peter. It did feel a little rushed at the end. I think it needed like 10 more minutes of them together.        
+
+“Harry Smith is a good man.”      
+“Harry is 65 years old Dad. It was a joke or it was supposed to be.”       
+“Still a good man.”      
+                   
+“We have three daughters. You knew this was coming.”     
+“Financing a Trilogy.”     
+                          
+“So have you met anyone?”                    
+“Since you asked me that last night, no mom.”              
+                                          
+“Sorry you’re old and don’t have a baby.”          
+                      
+“It’s Greg right?”                                  
+“It’s Gregg. I have two gs at the end of my name.”              
+“And you pronounce both of them?”                 
+                     
+“Goodbye gregggo”               
+“It’s just two gs”                       
+“Well I gave you three for each wife.”                 
+             
+**📼 Letterboxd Rating:** 2.0/5               
+**🥤 IMDB Rating:** 5.0/10      
+**✨ My Rating:** 4 ⭐  
+
+**🫣 Secondhand Embarrassment Level:** 2.5/5         
+**🔄️ Would I watch again?:** ✅               
+
+![12 Dates of Christmas Poster](/assests/images/12DatesChristmasPoster.png)       
+
+**🎞️Total Duration Watched:** 182 Minutes     
+
 ----    
 Thanks for reading, and I appreciate any movie suggestions for the rest of the month!       
 
