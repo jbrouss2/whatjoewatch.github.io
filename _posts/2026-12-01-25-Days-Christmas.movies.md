@@ -15,7 +15,7 @@ My goal is to watch a new to me Christmas movie, specifically Hallmark (or Hallm
 **🗓️ Release Year:**            
 **🍿 MPA Rating:**          
 **⌚ Duration:**  Minutes   
-**💾 Genre:** 
+**💾 Genre:**     
 **📺 Where I Watched:**   
                     
 **📝 IMDB Description:** [See Full IMDB Page]()       
@@ -111,7 +111,36 @@ Not really a spoiler: I wish we saw a little bit more between Christina and Pete
 
 ![12 Dates of Christmas Poster](/assests/images/12DatesChristmasPoster.png)       
 
-**🎞️Total Duration Watched:** 182 Minutes     
+**🎞️Total Duration Watched:** 182 Minutes   
+
+## Day 3: December 3rd    
+**🎥 Movie:** One Delicious Christmas         
+**🗓️ Release Year:** 2022              
+**🍿 MPA Rating:** TV PG           
+**⌚ Duration:** 85 Minutes   
+**💾 Genre:** Romance    
+**📺 Where I Watched:** HBO Max     
+                    
+**📝 IMDB Description:** Follows Abby, who inherited the property of Haven Restaurant and Inn, but being unable to manage both, she must team up with with hot shot chef Preston Weaver to "shake up" the holiday menu and get an investment from a restaurant mogul. [See Full IMDB Page](https://www.imdb.com/title/tt21821886/?ref_=fn_t_1)       
+              
+**🎬 Letterboxd Review:** This movie was pretty predictable, but it was nonetheless still enjoyable. Vanessa Marano and her sister Laura look just like each other omg. I will say that Vanessa's character, Abby, was decent. She was very controlling, but it fit her character. However, I will say her character said things, but her facial expressions didn't feel like they matched, or her voice sounds the same with no inflection for some sentences.         
+
+Preston, Alex Mallari Jr., was very likeable. He said some cheesy lines, but he was a believable character. I liked seeing how he and Abby worked together.           
+
+Bobby Flay makes a couple cameos in the movie as a prestigious food critic. One small pet peeve is he calls Preston; Preston's phone already shows the call answered, but then his character answers it like what???       
+
+This movie was fun and makes me want a s'more ifykyk, but I can't necessarily say I would watch it again. I did really enjoy the cooking aspect though!                
+             
+**📼 Letterboxd Rating:** 2.6/5               
+**🥤 IMDB Rating:** 6.0/10      
+**✨ My Rating:** 2.5 ⭐  
+
+**🫣 Secondhand Embarrassment Level:** 1.2/5         
+**🔄️ Would I watch again?:** ❌          
+
+![One Delicious Christmas Poste](/assests/images/OneDeliciousChristmas.png)         
+
+**🎞️Total Duration Watched:** 267 Minutes  
 
 ----    
 Thanks for reading, and I appreciate any movie suggestions for the rest of the month!       
