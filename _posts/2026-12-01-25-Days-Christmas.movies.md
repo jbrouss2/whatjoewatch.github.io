@@ -142,6 +142,41 @@ This movie was fun and makes me want a s'more ifykyk, but I can't necessarily sa
 
 **🎞️Total Duration Watched:** 267 Minutes  
 
+## Day 4: December 4th
+**🎥 Movie:** Christmas on the Ranch      
+**🗓️ Release Year:** 2024               
+**🍿 MPA Rating:** TV PG              
+**⌚ Duration:** 86 Minutes   
+**💾 Genre:** Romance     
+**📺 Where I Watched:** Prime Video (Also available on Hulu)  
+                    
+**📝 IMDB Description:** When a talk show relationship expert with her own romantic hang-ups gets stranded at a ranch before Christmas, the charming rancher reminds her that love is always worth the risk. [See Full IMDB Page](https://www.imdb.com/title/tt28197705/?ref_=fn_t_1)          
+              
+**🎬 Letterboxd Review:** It is set in Ohio…             
+
+How did she damage her car that much? Damn the daughter just airing out about Christina’s life right after meeting her.                              
+ 
+I want to go to the sock monkey museum.                    
+
+They have zero chemistry, her producer is annoying, and the main fmc has no facial expressions when saying any lines. They’ve only known each other for a few days.              
+
+The redeeming qualities are the daughter who I really liked, and the work the farm dones for esquine therapy.          
+
+“I want to be an influencer one day.” 💀        
+
+“I’ve got rizz.”       
+             
+**📼 Letterboxd Rating:** 2.5/5               
+**🥤 IMDB Rating:** 6.0/10      
+**✨ My Rating:** 1.5 ⭐  
+
+**🫣 Secondhand Embarrassment Level:** 0.3/5         
+**🔄️ Would I watch again?:** ❌          
+
+![Chrsitmas on the Ranch Poster](/assests/images/ChristmasOnTheRanchPoster.png)       
+
+**🎞️Total Duration Watched:** 353 Minutes      
+
 ----    
 Thanks for reading, and I appreciate any movie suggestions for the rest of the month!       
 
