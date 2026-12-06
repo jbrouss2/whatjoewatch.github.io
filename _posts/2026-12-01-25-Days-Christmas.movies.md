@@ -212,7 +212,7 @@ I will give the actress who plays Daria credit. She has more facial expressions 
 
 ![The Christmas Mixer Poster](/assests/images/TheChristmasMixerPoster.png)       
 
-**🎞️Total Duration Watched:** 439 Minutes    
+**🎞️Total Duration Watched:** 438 Minutes    
 
 ----    
 Thanks for reading, and I appreciate any movie suggestions for the rest of the month!       
