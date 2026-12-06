@@ -160,7 +160,7 @@ I want to go to the sock monkey museum.
 
 They have zero chemistry, her producer is annoying, and the main fmc has no facial expressions when saying any lines. They’ve only known each other for a few days.              
 
-The redeeming qualities are the daughter who I really liked, and the work the farm dones for esquine therapy.          
+The redeeming qualities are the daughter who I really liked, and the work the farm dones for equine therapy.          
 
 “I want to be an influencer one day.” 💀        
 
@@ -176,6 +176,43 @@ The redeeming qualities are the daughter who I really liked, and the work the fa
 ![Chrsitmas on the Ranch Poster](/assests/images/ChristmasOnTheRanchPoster.png)       
 
 **🎞️Total Duration Watched:** 353 Minutes      
+
+## Day 5: December 5th    
+**🎥 Movie:** The Christmas Mixer       
+**🗓️ Release Year:** 2025           
+**🍿 MPA Rating:** TV PG             
+**⌚ Duration:** 85 Minutes   
+**💾 Genre:** Romance       
+**📺 Where I Watched:** Prime Video      
+                    
+**📝 IMDB Description:** When a laid-off TV host and her cameraman launch a live stream holiday baking challenge, they whip up viral success, community spirit, and an unexpected romance. [See Full IMDB Page](https://www.imdb.com/title/tt37983291/?ref_=fn_t_1)       
+              
+**🎬 Letterboxd Review:** The fakest looking snow. She invites him over for dinner and it’s bright as hell outside.     
+
+What is this stupid flashback?      
+
+Why does Daria’s dad look so young but her mom looks so much older? Her mom gave her her mixer, yet when they go over for Christmas Eve she has a mixer then gets gifted a mixer and is like now I have one again. What?          
+
+The worst looking BBQ restaurant ever. You know it’s the worst BBQ you’ll ever have that you’re going to pay $30+ for.    
+
+Her dad worked the camera just as well as Sam did. Let me just throw away my job.      
+
+Nana Shirley was living it up at the retirement home. Let her be.     
+
+I will give the actress who plays Daria credit. She has more facial expressions then some of the films I’ve watched this year.       
+
+“Baking is power, Daria. Embrace it!”             
+             
+**📼 Letterboxd Rating:** 2.7/5                  
+**🥤 IMDB Rating:** 5.5/10      
+**✨ My Rating:** 0.5 ⭐      
+
+**🫣 Secondhand Embarrassment Level:** 0.3/5         
+**🔄️ Would I watch again?:** ❌          
+
+![The Christmas Mixer Poster](/assests/images/TheChristmasMixerPoster.png)       
+
+**🎞️Total Duration Watched:** 439 Minutes    
 
 ----    
 Thanks for reading, and I appreciate any movie suggestions for the rest of the month!       
