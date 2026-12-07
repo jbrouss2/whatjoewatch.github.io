@@ -8,7 +8,7 @@ tags: []
 *Time for the big city girl to travel back to her holiday home town to save her family's Christmas tree farm and fall in love with the rugged reindeer trainer lumberjack.*        
 
 ## The Goal    
-My goal is to watch a new to me Christmas movie, specifically Hallmark (or Hallmark adjacent) film. This means cringe and all (pray for me). I will experience at least 25 days of cheesy, predictable festively-themed lines. Afterwards, I will follow a similar format that I used in my [31 Days of Halloween](/_posts/2026-10-01-31-Days-Halloween.movies.md) blog! I will do my best not to spoil the movie, so that you may enjoy it too... in all its predictable glory. ✨          
+My goal is to watch a new to me Christmas movie, specifically Hallmark (or Hallmark adjacent) film. This means cringe and all (pray for me). I will experience at least 25 days of cheesy, predictable festively-themed lines. Afterwards, I will follow a similar format that I used in my [31 Days of Halloween](/_posts/2026-10-01-31-Days-Halloween.movies.md) blog! I will do my best not to spoil the movie, so that you may enjoy it too... in all its predictable glory. ✨   
 
 ## The Template    
 **🎥 Movie:**     
@@ -213,6 +213,48 @@ I will give the actress who plays Daria credit. She has more facial expressions 
 ![The Christmas Mixer Poster](/assests/images/TheChristmasMixerPoster.png)       
 
 **🎞️Total Duration Watched:** 438 Minutes    
+
+## Day 6: December 6th     
+**🎥 Movie:** Love at the Christmas Contest         
+**🗓️ Release Year:** 2022               
+**🍿 MPA Rating:** TV PG             
+**⌚ Duration:** 85 Minutes    
+**💾 Genre:** Romance       
+**📺 Where I Watched:** Prime Video      
+                    
+**📝 IMDB Description:** A young woman enters a Christmas tree decorating contest to honor the memory of her mother, only to discover that the competition includes her recently-widowered high school sweetheart, and his adorable 10-year-old daughter. [See Full IMDB Page](https://www.imdb.com/title/tt14187584/?ref_=fn_t_1)        
+              
+**🎬 Letterboxd Review:** Do you want to go to the Green Pine Grove Town Square Christmas Eve Festival of Lights Christmas Tree Decorating Contest Finalist Gala with me? 👉🏻👈🏻          
+
+How many times will they say Green Pine Grove Town Square Christmas Eve Festival of Lights?          
+
+IIIIIIIII                
+
+Why is everyone so shocked to see other people at the main town event? She made a whole big deal of the tree, but she didn’t recognize it at the event?                 
+
+You mean to say his sister went and worked a shift at the hospital and came back in the same night? In what world are they living in?                      
+
+The snowman looked imposed in.          
+
+I do love just how many gingerbread puns are in this film. Angie’s dad is really putting in the work to make these gingerbread sculptures.               
+
+The one star is solely for the worlds longest name of an event.              
+              
+“David?”               
+“Angie?”          
+“You know her?”        
+Duh of course they know each other.           
+             
+**📼 Letterboxd Rating:** 2.7/5               
+**🥤 IMDB Rating:** 5.8/10         
+**✨ My Rating:** 1 ⭐  
+
+**🫣 Secondhand Embarrassment Level:** 0.5/5         
+**🔄️ Would I watch again?:** ❌          
+
+![Love at the Christmas Contest Poster](/assests/images/LoveattheChristmasContestPoster.png)       
+
+**🎞️Total Duration Watched:** 523 Minutes     
 
 ----    
 Thanks for reading, and I appreciate any movie suggestions for the rest of the month!       
