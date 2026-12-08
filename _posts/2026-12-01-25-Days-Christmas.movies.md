@@ -228,7 +228,7 @@ I will give the actress who plays Daria credit. She has more facial expressions 
 
 How many times will they say Green Pine Grove Town Square Christmas Eve Festival of Lights?          
 
-IIIIIIIII                
+IIIIIIIII = 9                    
 
 Why is everyone so shocked to see other people at the main town event? She made a whole big deal of the tree, but she didn’t recognize it at the event?                 
 
@@ -255,6 +255,37 @@ Duh of course they know each other.
 ![Love at the Christmas Contest Poster](/assests/images/LoveattheChristmasContestPoster.png)       
 
 **🎞️Total Duration Watched:** 523 Minutes     
+
+## Day 7: December 7th    
+**🎥 Movie:** A Cherry Pie Christmas (OG title: A Wisconsin Christmas Pie)      
+**🗓️ Release Year:** 2025               
+**🍿 MPA Rating:** TV PG             
+**⌚ Duration:** 84 Minutes   
+**💾 Genre:**     
+**📺 Where I Watched:**   
+                    
+**📝 IMDB Description:** A pastry chef returns to Door County, WI for the holidays, and must choose between her dream job and the legacy of her family's cherry orchard business - with a little help from her high school sweetheart, and a lost cherry pie recipe. [See Full IMDB Page](https://www.imdb.com/title/tt36454258/?ref_=fn_t_1)        
+              
+**🎬 Letterboxd Review:** Also called “A Cherry Pie Christmas” on Netflix.       
+
+I liked this film! I thought it was one of the better Hallmark-esque films. I liked the story between Emma and Mitch. I liked what felt like a normal train of thought for Emma when learning about her family's orchard. It actually seemed like the main characters had some chemistry, and I liked her parents as well. I aslo loved Max. He was adorable.              
+
+I loved all the cheese puns in the film, too!   
+
+The music in the film was annoying though.    
+
+Tbh I did pick this movie bc the fmc had red hair lol.                 
+             
+**📼 Letterboxd Rating:** 2.0/5               
+**🥤 IMDB Rating:** 5.9/10      
+**✨ My Rating:** 3 ⭐  
+
+**🫣 Secondhand Embarrassment Level:** 0.3/5         
+**🔄️ Would I watch again?:** ❌          
+
+![A Cherry Pie Chrismtas Poster](/assests/images/CherryPieChristmasPoster.png)       
+
+**🎞️Total Duration Watched:** 607 Minutes   
 
 ----    
 Thanks for reading, and I appreciate any movie suggestions for the rest of the month!       
