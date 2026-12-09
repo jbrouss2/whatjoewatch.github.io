@@ -261,8 +261,8 @@ Duh of course they know each other.
 **🗓️ Release Year:** 2025               
 **🍿 MPA Rating:** TV PG             
 **⌚ Duration:** 84 Minutes   
-**💾 Genre:**     
-**📺 Where I Watched:**   
+**💾 Genre:** Romance        
+**📺 Where I Watched:** Netflix      
                     
 **📝 IMDB Description:** A pastry chef returns to Door County, WI for the holidays, and must choose between her dream job and the legacy of her family's cherry orchard business - with a little help from her high school sweetheart, and a lost cherry pie recipe. [See Full IMDB Page](https://www.imdb.com/title/tt36454258/?ref_=fn_t_1)        
               
@@ -286,6 +286,35 @@ Tbh I did pick this movie bc the fmc had red hair lol.
 ![A Cherry Pie Chrismtas Poster](/assests/images/CherryPieChristmasPoster.png)       
 
 **🎞️Total Duration Watched:** 607 Minutes   
+
+## Day 8: December 8th
+**🎥 Movie:** A Royal Date for Christmas       
+**🗓️ Release Year:** 2023            
+**🍿 MPA Rating:** TV G            
+**⌚ Duration:** 87 Minutes   
+**💾 Genre:** Romance       
+**📺 Where I Watched:** Netflix   
+                    
+**📝 IMDB Description:** Bella Sparks, runs Bella's Boutique. Stefan needs to be outfitted for a week of high-stakes meetings after his luggage goes missing. She accidentally discovers Stefan is actually Stefan William Francis Brown, the Duke of Tangford. [See Full IMDB Page](https://www.imdb.com/title/tt28188089/?ref_=fn_t_1)        
+              
+**🎬 Letterboxd Review:** I thought this film was cute. I liked the job that Bella had as a personal stylist, and I think it was unique to one of these movies. Of course, the male MMC is royalty. I think we did see a good amount of the main characters together. I really liked Bella's best friend/employee.      
+
+I do think the main characters didn't really have that much chemistry. I think there were some parts of it that could be done a little bit better, and I wish for some parts there was a little more info.      
+
+Overall, this film wasn't terrible, but it wasn't the best either. It is a good watch or one to put on and tune in some while doing another task.      
+
+Is it so hard for one of these films to have a real snowman??       
+             
+**📼 Letterboxd Rating:** 1.9/5               
+**🥤 IMDB Rating:** 5.5/10      
+**✨ My Rating:** 2 ⭐  
+
+**🫣 Secondhand Embarrassment Level:** 0.7/5         
+**🔄️ Would I watch again?:** ❌          
+
+![A Royal Date for Christmas Poster](/assests/images/ARoyalDateforChristmasPoster.png)       
+
+**🎞️Total Duration Watched:** 694 Minutes     
 
 ----    
 Thanks for reading, and I appreciate any movie suggestions for the rest of the month!       
