@@ -314,7 +314,42 @@ Is it so hard for one of these films to have a real snowman??
 
 ![A Royal Date for Christmas Poster](/assests/images/ARoyalDateforChristmasPoster.png)       
 
-**🎞️Total Duration Watched:** 694 Minutes     
+**🎞️Total Duration Watched:** 694 Minutes    
+
+## Day 9: December 9th
+**🎥 Movie:** Christmas Reservations     
+**🗓️ Release Year:** 2019               
+**🍿 MPA Rating:** TV PG              
+**⌚ Duration:** 83 Minutes   
+**💾 Genre:** Romance    
+**📺 Where I Watched:** Prime Video    
+                    
+**📝 IMDB Description:** It's Christmas at the Treeline Ski Resort, where Holly is the event coordinator at her family lodge. [See Full IMDB Page](https://www.imdb.com/title/tt10642154/?ref_=nv_sr_srsg_0_tt_1_nm_1_in_0_q_Christmas%20Reservation)       
+              
+**🎬 Letterboxd Review:** There were so many love story plots in this film. I did like the redheaded boy and the Indian girl. I liked the story line with her and her grandma. Her grandma was so silly, but she was very fun.          
+
+I did appreciate in this film that the main characters Holly and Kevin knew each other and had history, so it made their storyline a little more enjoyable.             
+
+The professional ski guy was pretty fun, and I liked Kay and Tay too.         
+
+Kevin was a meh dad like sir you don't know where your kids are or that they snuck a dog in??? Then his ideas were like okay sir calm down.          
+
+I just felt like this film feel short and lacked in some areas.       
+
+“Hey, what’s your name?”      
+“See you on the slopes!”        
+“Huh, that’s a funny name.”               
+             
+**📼 Letterboxd Rating:** 2.8/5               
+**🥤 IMDB Rating:** 6.0/10      
+**✨ My Rating:** 2 ⭐  
+
+**🫣 Secondhand Embarrassment Level:** 1.2/5         
+**🔄️ Would I watch again?:** ❌          
+
+![Christmas Reservations Poster](/assests/images/ChristmasReservationsPoster.png)       
+
+**🎞️Total Duration Watched:** 777 Minutes    
 
 ----    
 Thanks for reading, and I appreciate any movie suggestions for the rest of the month!       
