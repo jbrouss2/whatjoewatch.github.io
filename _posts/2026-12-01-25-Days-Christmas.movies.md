@@ -349,7 +349,36 @@ I just felt like this film feel short and lacked in some areas.
 
 ![Christmas Reservations Poster](/assests/images/ChristmasReservationsPoster.png)       
 
-**🎞️Total Duration Watched:** 777 Minutes    
+**🎞️Total Duration Watched:** 777 Minutes  
+
+## Day 10: December 10th    
+**🎥 Movie:** Rodeo Christmas Romance       
+**🗓️ Release Year:** 2025               
+**🍿 MPA Rating:** TV PG            
+**⌚ Duration:** 86 Minutes   
+**💾 Genre:** Romance       
+**📺 Where I Watched:** Netflix     
+                    
+**📝 IMDB Description:** When a rodeo bronc rider finds herself ranch-sitting for a friend while caring for her injured horse over Christmas, she clashes with a brooding veteran only to find that the magic of the season may be what they need to heal their hearts. [See Full IMDB Page](https://www.imdb.com/title/tt38271985/?ref_=fn_t_1)       
+              
+**🎬 Letterboxd Review:** This film was good, but it was nothing really rememberable. I did think the storyline was pretty unique, and they main characters did seem to have some chemistry. They all could act too which is always a plus for these films.              
+
+I wish we actually saw some horse riding and not just through one of the characters watching it on screen. I was surprised we never saw them ride the horses.              
+
+As expected, the main characters storyline moved fast, but it seemed like most of the FMC response was a little more realistic. There was a lot more making out in this film than the others.      
+
+Taking away half a star bc of the no horse riding and the fast-moving man.      
+             
+**📼 Letterboxd Rating:** 2.6/5               
+**🥤 IMDB Rating:** 5.8/10      
+**✨ My Rating:** 1.4 ⭐     
+
+**🫣 Secondhand Embarrassment Level:** 1.2/5         
+**🔄️ Would I watch again?:** ❌          
+
+![Rodeo Christmas Romance Poster](/assests/images/RodeoChristmasRomancePoster.png)       
+
+**🎞️Total Duration Watched:** 863 Minutes     
 
 ----    
 Thanks for reading, and I appreciate any movie suggestions for the rest of the month!       
