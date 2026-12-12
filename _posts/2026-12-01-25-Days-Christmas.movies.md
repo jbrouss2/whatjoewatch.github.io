@@ -380,6 +380,33 @@ Taking away half a star bc of the no horse riding and the fast-moving man.
 
 **🎞️Total Duration Watched:** 863 Minutes     
 
+## Day 11: December 11th    
+**🎥 Movie:** Christmas on Windmill Way         
+**🗓️ Release Year:** 2023                 
+**🍿 MPA Rating:** TV PG              
+**⌚ Duration:** 84 Minutes     
+**💾 Genre:** Romance         
+**📺 Where I Watched:** Prime Video       
+                    
+**📝 IMDB Description:** Mia Meijer expects that her Oma Ann will win the Christmas Market Fest Dutch Bake-Off competition with her award-winning Kerststol, but her Oma has difficult news to share; also, Mia's ex returns and brings problems for the mill. [See Full IMDB Page](https://www.imdb.com/title/tt28152535/?ref_=fn_t_1)       
+              
+**🎬 Letterboxd Review:** The main FMC ✨whispers✨ the entire movie, and she has no inflection or emotion in her voice. This was another CMM film, and yeah, he is the only good thing in the film. The windmill looks so unbelievably fake. There are zero things actually Dutch in the film. They didn't think to put things in the contract nor to register the windmill as a historic landmark.        
+
+The bake-off had no meaning in the movie, and we barely see the Christmas market they keep raving about. The mayor makes the unanimous decision in the bake-off like um sir you are the only judge.      
+
+Why would this town need THREE places for people to stay to visit the windmill that they would tear down so what would they be visiting? Make it make sense.         
+            
+**📼 Letterboxd Rating:** 1.9/5               
+**🥤 IMDB Rating:** 5.1/10      
+**✨ My Rating:** 1 ⭐  
+
+**🫣 Secondhand Embarrassment Level:** 0.3/5         
+**🔄️ Would I watch again?:** ❌          
+
+![Christmas on Windmill Way](/assests/images/ChristmasOnWindmillWayPoster.png)       
+
+**🎞️Total Duration Watched:** 947 Minutes  
+
 ----    
 Thanks for reading, and I appreciate any movie suggestions for the rest of the month!       
 
