@@ -407,6 +407,33 @@ Why would this town need THREE places for people to stay to visit the windmill t
 
 **🎞️Total Duration Watched:** 947 Minutes  
 
+## Day 12: December 12th    
+**🎥 Movie:** Reporting for Christmas       
+**🗓️ Release Year:** 2023               
+**🍿 MPA Rating:** TV PG             
+**⌚ Duration:** 86 Minutes   
+**💾 Genre:** Romance        
+**📺 Where I Watched:** Netflix      
+                    
+**📝 IMDB Description:** When an idealistic reporter is assigned a puff piece about a Christmas toy manufacturer over the holidays, a charming toymaker inspires her to search her heart to find true happiness. [See Full IMDB Page](https://www.imdb.com/title/tt22167232/?ref_=fn_t_1)       
+              
+**🎬 Letterboxd Review:** So in the Hallmark Christmas universe there are either two sock monkey museums (Ohio and Iowa) or one of them has no clue where they are. I spotted it and realized we saw the sock monkey museum in Christmas on the Ranch. It’s literally the same town because there was the infamous bridge where the girl in CotR crashes.           
+
+This movie did not hold my attention. He comes out in a towel. He doesn’t listen to her when she tries to explain. She falls in love with him in like a week. The cameraman’s love story seems more believable.               
+ 
+I did like the mistletoads.              
+             
+**📼 Letterboxd Rating:** 2.2/5               
+**🥤 IMDB Rating:** 5.6/10      
+**✨ My Rating:** 1 ⭐  
+
+**🫣 Secondhand Embarrassment Level:** 0.7/5         
+**🔄️ Would I watch again?:** ❌          
+
+![Reporting for Christmas Poster](/assests/images/ReportingForChristmasPoster.png)       
+
+**🎞️Total Duration Watched:** 1,033 Minutes      
+
 ----    
 Thanks for reading, and I appreciate any movie suggestions for the rest of the month!       
 
