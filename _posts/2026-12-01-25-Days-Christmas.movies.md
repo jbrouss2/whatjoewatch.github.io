@@ -434,6 +434,31 @@ I did like the mistletoads.
 
 **🎞️Total Duration Watched:** 1,033 Minutes      
 
+## Day 13: December 13th     
+**🎥 Movie:** EXmas         
+**🗓️ Release Year:** 2023                
+**🍿 MPA Rating:** PG-13             
+**⌚ Duration:** 93 Minutes   
+**💾 Genre:** Rom-Com         
+**📺 Where I Watched:** Prime Video      
+                    
+**📝 IMDB Description:** Graham surprises his family at Christmas--and arrives to find his ex-fiancee already celebrating the holiday with his family. [See Full IMDB Page](https://www.imdb.com/title/tt29536228/?ref_=nv_sr_srsg_1_tt_7_nm_0_in_0_q_EXmas)       
+              
+**🎬 Letterboxd Review:** Alright I enjoyed this one! It had so many good and funny lines. I thought the story was pretty good. At some points it was a little over the top, but I think it all worked together.         
+
+It was also nice that everyone could act. I loved Graham’s family, and they were such a realistic, nosey family. The duck baby Jesus was my favorite.                
+             
+**📼 Letterboxd Rating:** 2.5/5               
+**🥤 IMDB Rating:** 5.7/10      
+**✨ My Rating:** 3.5 ⭐     
+
+**🫣 Secondhand Embarrassment Level:** 2.3/5         
+**🔄️ Would I watch again?:** ✅                
+
+![EXmas Poster](/assests/images/EXmasPoster.png)       
+
+**🎞️Total Duration Watched:** 1,126 Minutes   
+
 ----    
 Thanks for reading, and I appreciate any movie suggestions for the rest of the month!       
 
