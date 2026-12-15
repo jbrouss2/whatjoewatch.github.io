@@ -38,7 +38,7 @@ My goal is to watch a new to me Christmas movie, specifically Hallmark (or Hallm
 So cozy up, grab your cocoa, and let's talk about these holiday movies because it's time for a Hallmark Christmas! ❄️      
 
 ## Day 1: December 1st     
- **🎥 Movie:** Postcards for Christmas     
+**🎥 Movie:** Postcards for Christmas     
 **🗓️ Release Year:** 2026           
 **🍿 MPA Rating:** TV Movie              
 **⌚ Duration:** 86 Minutes   
@@ -458,6 +458,39 @@ It was also nice that everyone could act. I loved Graham’s family, and they we
 ![EXmas Poster](/assests/images/EXmasPoster.png)       
 
 **🎞️Total Duration Watched:** 1,126 Minutes   
+
+## Day 14: December 14th     
+**🎥 Movie:** A Christmas Open House      
+**🗓️ Release Year:** 2022               
+**🍿 MPA Rating:** TV PG             
+**⌚ Duration:** 88 Minutes   
+**💾 Genre:** Romance         
+**📺 Where I Watched:** HBO Max      
+                    
+**📝 IMDB Description:** Follows Melissa, an Atlanta property stager who teams with her old high school crush, David, to renovate and sell her mom's house, and as Christmas approaches and the tensions grow, so does a romantic relationship between them. [See Full IMDB Page](https://www.imdb.com/title/tt21821260/?ref_=fn_t_1)       
+              
+**🎬 Letterboxd Review:** This felt like an HGTV ad…            
+
+I do like the characters from Home Town (Ben and Erin Napier). They were a little silly, but it was fun. We did get to see Laurel, MS.                
+
+The main characters felt like they did actually get along with each other which was nice. Small town feels.                              
+
+“Girl, preach.”              
+
+“We’ll find a solution.”           
+“Does that involve you running me over repeatedly with your truck?”           
+“That was plan B.”           
+             
+**📼 Letterboxd Rating:** 2.5/5               
+**🥤 IMDB Rating:** 5.1/10      
+**✨ My Rating:** 2 ⭐  
+
+**🫣 Secondhand Embarrassment Level:** 1.0/5         
+**🔄️ Would I watch again?:** ❌              
+
+![A Christmas Open House Poster](/assests/images/AChristmasOpenHousePoster.png)       
+
+**🎞️Total Duration Watched:** 1,214 Minutes     
 
 ----    
 Thanks for reading, and I appreciate any movie suggestions for the rest of the month!       
