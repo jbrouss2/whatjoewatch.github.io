@@ -490,7 +490,34 @@ The main characters felt like they did actually get along with each other which 
 
 ![A Christmas Open House Poster](/assests/images/AChristmasOpenHousePoster.png)       
 
-**🎞️Total Duration Watched:** 1,214 Minutes     
+**🎞️Total Duration Watched:** 1,214 Minutes   
+
+## Day 15: December 15th      
+**🎥 Movie:** A Royal Christmas Manor        
+**🗓️ Release Year:** 2025                 
+**🍿 MPA Rating:** TV PG                
+**⌚ Duration:** 84 Minutes         
+**💾 Genre:** Romance             
+**📺 Where I Watched:** Peacock         
+                    
+**📝 IMDB Description:** Prince Alexander of Fredonia escapes to a cozy inn hoping to experience a traditional American Christmas. Katie, who runs the inn, falls for him, completely unaware of his true royal identity. [See Full IMDB Page](https://www.imdb.com/title/tt30797225/?ref_=nv_sr_srsg_1_tt_7_nm_0_in_0_q_A%20royal%20christmas%20manor)       
+              
+**🎬 Letterboxd Review:** I liked the prince. I didn't really feel like the main characters had all that much chemistry. I did like Mr. Norton, and I liked how he wanted to help Prince Alexander out.                               
+
+Honestly, I think Alexander and Jackson had more chemistry than Alexander and Katie. Alexander's mom was a little over the top. I kind of wish we saw more interaction between other characters. I did like Alexander and Jackson's festive Christmas jumpers.              
+
+There were some funny lines, and I did appreciate the made-up country of Fredonia.               
+             
+**📼 Letterboxd Rating:** Not enough to make an average/5               
+**🥤 IMDB Rating:** 6.0/10      
+**✨ My Rating:** 1.5 ⭐  
+
+**🫣 Secondhand Embarrassment Level:** 0.7/5         
+**🔄️ Would I watch again?:** ❌          
+
+![A Royal Christmas Manor Poster](/assests/images/ARoyalChristmasManor.png)       
+
+**🎞️Total Duration Watched:** 1,298 Minutes    
 
 ----    
 Thanks for reading, and I appreciate any movie suggestions for the rest of the month!       
