@@ -519,6 +519,33 @@ There were some funny lines, and I did appreciate the made-up country of Fredoni
 
 **🎞️Total Duration Watched:** 1,298 Minutes    
 
+## Day 16: December 16th   
+**🎥 Movie:** Christmas Joy         
+**🗓️ Release Year:** 2018               
+**🍿 MPA Rating:** TV G              
+**⌚ Duration:** 84 Minutes   
+**💾 Genre:** Romance          
+**📺 Where I Watched:** YouTube      
+                    
+**📝 IMDB Description:** Joy Holbrook is a market researcher about to get a sweet promotion just in time for the holidays. But she receives an urgent phone call from home and rushes back to help her Aunt recover from surgery, reuniting with her former crush, Ben. [See Full IMDB Page](https://www.imdb.com/title/tt8587650/?ref_=fn_t_1)       
+              
+**🎬 Letterboxd Review:** This movie was enjoyable. I liked the main characters, and they did seem to get along well. I like the main character and her best friend/work partner. I think that Joy's main boss was terrible. She was inconsiderate. I understand work is important, but she had not respect for work life balance.              
+
+I expected to see more interaction with Joy and her aunt. I did like when the town showed up to help Joy out. There was a part where Joy first goes to the coffee shop and does a look and runs in. What was that about??             
+
+Regardless, this seems to be on the better side of Hallmark movies.        
+             
+**📼 Letterboxd Rating:** 2.8/5               
+**🥤 IMDB Rating:** 6.4/10      
+**✨ My Rating:** 2.5 ⭐  
+
+**🫣 Secondhand Embarrassment Level:** 0.3/5         
+**🔄️ Would I watch again?:** ❌          
+
+![Christmas Joy Poster](/assests/images/ChristmasJoyPoster.png)       
+
+**🎞️Total Duration Watched:** 1,382 Minutes     
+
 ----    
 Thanks for reading, and I appreciate any movie suggestions for the rest of the month!       
 
