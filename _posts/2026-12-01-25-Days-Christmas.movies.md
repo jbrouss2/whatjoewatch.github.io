@@ -531,7 +531,9 @@ There were some funny lines, and I did appreciate the made-up country of Fredoni
               
 **🎬 Letterboxd Review:** This movie was enjoyable. I liked the main characters, and they did seem to get along well. I like the main character and her best friend/work partner. I think that Joy's main boss was terrible. She was inconsiderate. I understand work is important, but she had not respect for work life balance.              
 
-I expected to see more interaction with Joy and her aunt. I did like when the town showed up to help Joy out. There was a part where Joy first goes to the coffee shop and does a look and runs in. What was that about??             
+I expected to see more interaction with Joy and her aunt. I did like when the town showed up to help Joy out. There was a part where Joy first goes to the coffee shop and does a look and runs in. What was that about??         
+
+The gala takes place on my birthday!     
 
 Regardless, this seems to be on the better side of Hallmark movies.        
              
@@ -545,6 +547,44 @@ Regardless, this seems to be on the better side of Hallmark movies.
 ![Christmas Joy Poster](/assests/images/ChristmasJoyPoster.png)       
 
 **🎞️Total Duration Watched:** 1,382 Minutes     
+
+## Day 17: December 17th    
+**🎥 Movie:** Too Close for Christmas        
+**🗓️ Release Year:** 2020               
+**🍿 MPA Rating:** G             
+**⌚ Duration:** 88 Minutes   
+**💾 Genre:** Romance       
+**📺 Where I Watched:** Peacock (Also available on YouTube)    
+                    
+**📝 IMDB Description:** A woman's feelings start to change when she reluctantly spends Christmas with the man responsible for ending her last relationship. [See Full IMDB Page](https://www.imdb.com/title/tt13273702/?ref_=nv_sr_srsg_0_tt_8_nm_0_in_0_q_too%20close%20for%20chr)        
+              
+**🎬 Letterboxd Review:** Another for the CMMCU + Jessica Lowndes       
+
+Maxie, blink twice if you’re being held captive.         
+
+The family is a little unhinged. I think I’d be annoyed if my sister invited me to Christmas but didn’t tell me that the guy I blamed for breaking up my relationship was there. Then she also didn’t tell me the family gets up super early after she knows all I want to do is relax. Then on top of that they have this whole list of things they do every day leading up to Christmas.  They love Christmas so much that they wait to get their tree until December 22 and somehow they are so many trees left.            
+
+I didn’t care for Hayley (fmc) in this film to me she was kind of annoying. I do appreciate that girl be snacking. I think just the blaming Paul (mmc) for her relationship was eh and then she got over it and they became friends but then she has this weird interaction after talking to his ex. I raised my second-hand embarrassment level just for her speech for that part.               
+
+I did really like Paul (Chad Michael Murray) in this film. I enjoyed his character and thought he had a little more fun with this character. The elves/gnomes whatever were creepy though.  
+
+The mom got sick, and I thought she was going to come back to be sick sick but nah she just had a cold. It was such a huge plot point though. Also, so much dialogue about chestnuts. 
+
+“You look awful.”                                     
+“Thank you, I’ve actually been feeling much better.”                                       
+
+“Hey woah woah woah woah woah woah woah woah woah hey. What’s going on? I don’t understand.”            
+             
+**📼 Letterboxd Rating:** 2.3/5               
+**🥤 IMDB Rating:** 5.7/10      
+**✨ My Rating:** 1 ⭐  
+
+**🫣 Secondhand Embarrassment Level:** 1.5/5         
+**🔄️ Would I watch again?:** ❌          
+
+![Too Close for Christmas Poster](/assests/images/TooCloseforChristmasPoster.png)       
+
+**🎞️Total Duration Watched:** 1,470 Minutes     
 
 ----    
 Thanks for reading, and I appreciate any movie suggestions for the rest of the month!       
