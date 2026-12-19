@@ -586,6 +586,39 @@ The mom got sick, and I thought she was going to come back to be sick sick but n
 
 **🎞️Total Duration Watched:** 1,470 Minutes     
 
+## Day 18: December 18th     
+**🎥 Movie:** Love, Lattes and Christmas Lights          
+**🗓️ Release Year:** 2025               
+**🍿 MPA Rating:** TV PG         
+**⌚ Duration:** 80 Minutes   
+**💾 Genre:** Romance         
+**📺 Where I Watched:** Prime Video      
+                    
+**📝 IMDB Description:** A struggling coffee shop owner, Sophie Clarke, and a corporate real estate developer, Ethan Blake, are at odds over the future of her cafe. But when they're forced to team up for the town's Christmas tree lighting, romance brews between them. [See Full IMDB Page](https://www.imdb.com/title/tt35993046/?ref_=fn_t_1)        
+              
+**🎬 Letterboxd Review:** Wow… if I could give this 0 stars I would. JUST PUT SOMETHING IN THE CUPS, WE CAN TELL THEY ARE EMPTY!                                 
+
+Have any of these people ever interacted with other human beings?                        
+
+YOU ARE NOT IN LOVE WITH HIM. YOU DO NOT KNOW HIM. IT HAS BEEN LESS THAN 11 DAYS.   
+
+He's a huge real estate developer in the tiniest office where they almost touch knees.             
+
+“He’s so dumb he sat with the orange juice for 5 hours because the bottle said concentrate.”      
+
+“He’s so dumb he got fired from his job at the M&M factory for throwing out all the Ws.”         
+             
+**📼 Letterboxd Rating:** Not enough to make an average/5               
+**🥤 IMDB Rating:** 4.9/10      
+**✨ My Rating:** 0.5 ⭐  
+
+**🫣 Secondhand Embarrassment Level:** 3/5         
+**🔄️ Would I watch again?:** ❌          
+
+![Love, Lattes and the Christmas Lights](/assests/images/LoveLattesandChristmasLightsPoster.png)       
+
+**🎞️Total Duration Watched:** 1,550 Minutes    
+
 ----    
 Thanks for reading, and I appreciate any movie suggestions for the rest of the month!       
 
