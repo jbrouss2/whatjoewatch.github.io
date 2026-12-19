@@ -602,7 +602,9 @@ Have any of these people ever interacted with other human beings?
 
 YOU ARE NOT IN LOVE WITH HIM. YOU DO NOT KNOW HIM. IT HAS BEEN LESS THAN 11 DAYS.   
 
-He's a huge real estate developer in the tiniest office where they almost touch knees.             
+He's a huge real estate developer in the tiniest office where they almost touch knees.    
+
+The beginning had so many shots of his nipples... WHY?????     
 
 “He’s so dumb he sat with the orange juice for 5 hours because the bottle said concentrate.”      
 
@@ -617,7 +619,7 @@ He's a huge real estate developer in the tiniest office where they almost touch 
 
 ![Love, Lattes and the Christmas Lights](/assests/images/LoveLattesandChristmasLightsPoster.png)       
 
-**🎞️Total Duration Watched:** 1,550 Minutes    
+**🎞️Total Duration Watched:** 1,550 Minutes  
 
 ----    
 Thanks for reading, and I appreciate any movie suggestions for the rest of the month!       
