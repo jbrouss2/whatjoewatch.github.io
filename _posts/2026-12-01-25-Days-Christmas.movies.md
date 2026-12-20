@@ -15,7 +15,6 @@ My goal is to watch a new to me Christmas movie, specifically Hallmark (or Hallm
 **🗓️ Release Year:**            
 **🍿 MPA Rating:**          
 **⌚ Duration:**  Minutes   
-**💾 Genre:**     
 **📺 Where I Watched:**   
                     
 **📝 IMDB Description:** [See Full IMDB Page]()       
@@ -42,7 +41,6 @@ So cozy up, grab your cocoa, and let's talk about these holiday movies because i
 **🗓️ Release Year:** 2026           
 **🍿 MPA Rating:** TV Movie              
 **⌚ Duration:** 86 Minutes   
-**💾 Genre:** Romance   
 **📺 Where I Watched:** Hulu     
                     
 **📝 IMDB Description:** Hannah Norton moves to Mistletoe Valley for the holidays to work at the local post office with her college best friend. She sets out to solve the mystery behind a batch of postcards with the help of Ford Montgomery, a local radio station DJ. [See Full IMDB Page](https://www.imdb.com/title/tt50880016/?ref_=nv_sr_srsg_0_tt_8_nm_0_in_0_q_postcards%20)          
@@ -65,7 +63,6 @@ So cozy up, grab your cocoa, and let's talk about these holiday movies because i
 **🗓️ Release Year:** 2026           
 **🍿 MPA Rating:** TV 14                
 **⌚ Duration:** 96 Minutes   
-**💾 Genre:** Romance     
 **📺 Where I Watched:** Hulu       
                     
 **📝 IMDB Description:** Follows Christina Walker, a successful shop owner who has devoted her energy to her career at the expense of her dating life, as she goes on 12 dates in the 12 weeks leading up to Christmas hoping to find Mr. Right. [See Full IMDB Page](https://www.imdb.com/title/tt39219651/?ref_=fn_t_1)       
@@ -118,7 +115,6 @@ Not really a spoiler: I wish we saw a little bit more between Christina and Pete
 **🗓️ Release Year:** 2022              
 **🍿 MPA Rating:** TV PG           
 **⌚ Duration:** 85 Minutes   
-**💾 Genre:** Romance    
 **📺 Where I Watched:** HBO Max     
                     
 **📝 IMDB Description:** Follows Abby, who inherited the property of Haven Restaurant and Inn, but being unable to manage both, she must team up with with hot shot chef Preston Weaver to "shake up" the holiday menu and get an investment from a restaurant mogul. [See Full IMDB Page](https://www.imdb.com/title/tt21821886/?ref_=fn_t_1)       
@@ -147,7 +143,6 @@ This movie was fun and makes me want a s'more ifykyk, but I can't necessarily sa
 **🗓️ Release Year:** 2024               
 **🍿 MPA Rating:** TV PG              
 **⌚ Duration:** 86 Minutes   
-**💾 Genre:** Romance     
 **📺 Where I Watched:** Prime Video (Also available on Hulu)  
                     
 **📝 IMDB Description:** When a talk show relationship expert with her own romantic hang-ups gets stranded at a ranch before Christmas, the charming rancher reminds her that love is always worth the risk. [See Full IMDB Page](https://www.imdb.com/title/tt28197705/?ref_=fn_t_1)          
@@ -182,7 +177,6 @@ The redeeming qualities are the daughter who I really liked, and the work the fa
 **🗓️ Release Year:** 2025           
 **🍿 MPA Rating:** TV PG             
 **⌚ Duration:** 85 Minutes   
-**💾 Genre:** Romance       
 **📺 Where I Watched:** Prime Video      
                     
 **📝 IMDB Description:** When a laid-off TV host and her cameraman launch a live stream holiday baking challenge, they whip up viral success, community spirit, and an unexpected romance. [See Full IMDB Page](https://www.imdb.com/title/tt37983291/?ref_=fn_t_1)       
@@ -219,7 +213,6 @@ I will give the actress who plays Daria credit. She has more facial expressions 
 **🗓️ Release Year:** 2022               
 **🍿 MPA Rating:** TV PG             
 **⌚ Duration:** 85 Minutes    
-**💾 Genre:** Romance       
 **📺 Where I Watched:** Prime Video      
                     
 **📝 IMDB Description:** A young woman enters a Christmas tree decorating contest to honor the memory of her mother, only to discover that the competition includes her recently-widowered high school sweetheart, and his adorable 10-year-old daughter. [See Full IMDB Page](https://www.imdb.com/title/tt14187584/?ref_=fn_t_1)        
@@ -261,7 +254,6 @@ Duh of course they know each other.
 **🗓️ Release Year:** 2025               
 **🍿 MPA Rating:** TV PG             
 **⌚ Duration:** 84 Minutes   
-**💾 Genre:** Romance        
 **📺 Where I Watched:** Netflix      
                     
 **📝 IMDB Description:** A pastry chef returns to Door County, WI for the holidays, and must choose between her dream job and the legacy of her family's cherry orchard business - with a little help from her high school sweetheart, and a lost cherry pie recipe. [See Full IMDB Page](https://www.imdb.com/title/tt36454258/?ref_=fn_t_1)        
@@ -292,7 +284,6 @@ Tbh I did pick this movie bc the fmc had red hair lol.
 **🗓️ Release Year:** 2023            
 **🍿 MPA Rating:** TV G            
 **⌚ Duration:** 87 Minutes   
-**💾 Genre:** Romance       
 **📺 Where I Watched:** Netflix   
                     
 **📝 IMDB Description:** Bella Sparks, runs Bella's Boutique. Stefan needs to be outfitted for a week of high-stakes meetings after his luggage goes missing. She accidentally discovers Stefan is actually Stefan William Francis Brown, the Duke of Tangford. [See Full IMDB Page](https://www.imdb.com/title/tt28188089/?ref_=fn_t_1)        
@@ -321,7 +312,6 @@ Is it so hard for one of these films to have a real snowman??
 **🗓️ Release Year:** 2019               
 **🍿 MPA Rating:** TV PG              
 **⌚ Duration:** 83 Minutes   
-**💾 Genre:** Romance    
 **📺 Where I Watched:** Prime Video    
                     
 **📝 IMDB Description:** It's Christmas at the Treeline Ski Resort, where Holly is the event coordinator at her family lodge. [See Full IMDB Page](https://www.imdb.com/title/tt10642154/?ref_=nv_sr_srsg_0_tt_1_nm_1_in_0_q_Christmas%20Reservation)       
@@ -356,7 +346,6 @@ I just felt like this film feel short and lacked in some areas.
 **🗓️ Release Year:** 2025               
 **🍿 MPA Rating:** TV PG            
 **⌚ Duration:** 86 Minutes   
-**💾 Genre:** Romance       
 **📺 Where I Watched:** Netflix     
                     
 **📝 IMDB Description:** When a rodeo bronc rider finds herself ranch-sitting for a friend while caring for her injured horse over Christmas, she clashes with a brooding veteran only to find that the magic of the season may be what they need to heal their hearts. [See Full IMDB Page](https://www.imdb.com/title/tt38271985/?ref_=fn_t_1)       
@@ -385,7 +374,6 @@ Taking away half a star bc of the no horse riding and the fast-moving man.
 **🗓️ Release Year:** 2023                 
 **🍿 MPA Rating:** TV PG              
 **⌚ Duration:** 84 Minutes     
-**💾 Genre:** Romance         
 **📺 Where I Watched:** Prime Video       
                     
 **📝 IMDB Description:** Mia Meijer expects that her Oma Ann will win the Christmas Market Fest Dutch Bake-Off competition with her award-winning Kerststol, but her Oma has difficult news to share; also, Mia's ex returns and brings problems for the mill. [See Full IMDB Page](https://www.imdb.com/title/tt28152535/?ref_=fn_t_1)       
@@ -412,7 +400,6 @@ Why would this town need THREE places for people to stay to visit the windmill t
 **🗓️ Release Year:** 2023               
 **🍿 MPA Rating:** TV PG             
 **⌚ Duration:** 86 Minutes   
-**💾 Genre:** Romance        
 **📺 Where I Watched:** Netflix      
                     
 **📝 IMDB Description:** When an idealistic reporter is assigned a puff piece about a Christmas toy manufacturer over the holidays, a charming toymaker inspires her to search her heart to find true happiness. [See Full IMDB Page](https://www.imdb.com/title/tt22167232/?ref_=fn_t_1)       
@@ -439,7 +426,6 @@ I did like the mistletoads.
 **🗓️ Release Year:** 2023                
 **🍿 MPA Rating:** PG-13             
 **⌚ Duration:** 93 Minutes   
-**💾 Genre:** Rom-Com         
 **📺 Where I Watched:** Prime Video      
                     
 **📝 IMDB Description:** Graham surprises his family at Christmas--and arrives to find his ex-fiancee already celebrating the holiday with his family. [See Full IMDB Page](https://www.imdb.com/title/tt29536228/?ref_=nv_sr_srsg_1_tt_7_nm_0_in_0_q_EXmas)       
@@ -464,7 +450,6 @@ It was also nice that everyone could act. I loved Graham’s family, and they we
 **🗓️ Release Year:** 2022               
 **🍿 MPA Rating:** TV PG             
 **⌚ Duration:** 88 Minutes   
-**💾 Genre:** Romance         
 **📺 Where I Watched:** HBO Max      
                     
 **📝 IMDB Description:** Follows Melissa, an Atlanta property stager who teams with her old high school crush, David, to renovate and sell her mom's house, and as Christmas approaches and the tensions grow, so does a romantic relationship between them. [See Full IMDB Page](https://www.imdb.com/title/tt21821260/?ref_=fn_t_1)       
@@ -497,7 +482,6 @@ The main characters felt like they did actually get along with each other which 
 **🗓️ Release Year:** 2025                 
 **🍿 MPA Rating:** TV PG                
 **⌚ Duration:** 84 Minutes         
-**💾 Genre:** Romance             
 **📺 Where I Watched:** Peacock         
                     
 **📝 IMDB Description:** Prince Alexander of Fredonia escapes to a cozy inn hoping to experience a traditional American Christmas. Katie, who runs the inn, falls for him, completely unaware of his true royal identity. [See Full IMDB Page](https://www.imdb.com/title/tt30797225/?ref_=nv_sr_srsg_1_tt_7_nm_0_in_0_q_A%20royal%20christmas%20manor)       
@@ -524,7 +508,6 @@ There were some funny lines, and I did appreciate the made-up country of Fredoni
 **🗓️ Release Year:** 2018               
 **🍿 MPA Rating:** TV G              
 **⌚ Duration:** 84 Minutes   
-**💾 Genre:** Romance          
 **📺 Where I Watched:** YouTube      
                     
 **📝 IMDB Description:** Joy Holbrook is a market researcher about to get a sweet promotion just in time for the holidays. But she receives an urgent phone call from home and rushes back to help her Aunt recover from surgery, reuniting with her former crush, Ben. [See Full IMDB Page](https://www.imdb.com/title/tt8587650/?ref_=fn_t_1)       
@@ -553,7 +536,6 @@ Regardless, this seems to be on the better side of Hallmark movies.
 **🗓️ Release Year:** 2020               
 **🍿 MPA Rating:** G             
 **⌚ Duration:** 88 Minutes   
-**💾 Genre:** Romance       
 **📺 Where I Watched:** Peacock (Also available on YouTube)    
                     
 **📝 IMDB Description:** A woman's feelings start to change when she reluctantly spends Christmas with the man responsible for ending her last relationship. [See Full IMDB Page](https://www.imdb.com/title/tt13273702/?ref_=nv_sr_srsg_0_tt_8_nm_0_in_0_q_too%20close%20for%20chr)        
@@ -591,7 +573,6 @@ The mom got sick, and I thought she was going to come back to be sick sick but n
 **🗓️ Release Year:** 2025               
 **🍿 MPA Rating:** TV PG         
 **⌚ Duration:** 80 Minutes   
-**💾 Genre:** Romance         
 **📺 Where I Watched:** Prime Video      
                     
 **📝 IMDB Description:** A struggling coffee shop owner, Sophie Clarke, and a corporate real estate developer, Ethan Blake, are at odds over the future of her cafe. But when they're forced to team up for the town's Christmas tree lighting, romance brews between them. [See Full IMDB Page](https://www.imdb.com/title/tt35993046/?ref_=fn_t_1)        
@@ -620,6 +601,34 @@ The beginning had so many shots of his nipples... WHY?????
 ![Love, Lattes and the Christmas Lights](/assests/images/LoveLattesandChristmasLightsPoster.png)       
 
 **🎞️Total Duration Watched:** 1,550 Minutes  
+
+## Day 19: December 19th    
+**🎥 Movie:** Merry Mystery Chrismtas        
+**🗓️ Release Year:** 2023                  
+**🍿 MPA Rating:** TV PG             
+**⌚ Duration:** 84 Minutes   
+**📺 Where I Watched:** Prime Video      
+                    
+**📝 IMDB Description:** A rising star reporter must uncover the identity of a local late-night bandit who has been stealing beautiful home Christmas displays across the city. [See Full IMDB Page](https://www.imdb.com/title/tt29904237/?ref_=nv_sr_srsg_0_tt_7_nm_1_in_0_q_merry%20mystery)        
+              
+**🎬 Letterboxd Review:** Take a shot every time Krista's boss says the word "hashtag."     
+
+You don't love him, you just met.      
+
+The reveal of the real culprit was disappointing. I liked the premise, but I wanted more investigating. :/     
+
+Grandma was all up in Ryan's business.     
+             
+**📼 Letterboxd Rating:** 2.8/5               
+**🥤 IMDB Rating:** 5.8/10      
+**✨ My Rating:** 1 ⭐  
+
+**🫣 Secondhand Embarrassment Level:** 1.2/5         
+**🔄️ Would I watch again?:** ❌          
+
+![Merry Mystery Christmas Poster](/assests/images/MerryMysteryChristmasPoster.png)       
+
+**🎞️Total Duration Watched:** 1,634 Minutes    
 
 ----    
 Thanks for reading, and I appreciate any movie suggestions for the rest of the month!       
