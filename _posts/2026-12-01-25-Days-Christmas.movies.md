@@ -628,7 +628,37 @@ Grandma was all up in Ryan's business.
 
 ![Merry Mystery Christmas Poster](/assests/images/MerryMysteryChristmasPoster.png)       
 
-**🎞️Total Duration Watched:** 1,634 Minutes    
+**🎞️Total Duration Watched:** 1,634 Minutes   
+
+## Day 20: December 20th   
+**🎥 Movie:** Merry Missed Connection (AKA The Perfect Christmas Date)     
+**🗓️ Release Year:** 2024               
+**🍿 MPA Rating:** TV PG               
+**⌚ Duration:** 85 Minutes   
+**📺 Where I Watched:** Netflix      
+                    
+**📝 IMDB Description:** At speed dating, Marie accidentally swaps diaries with a stranger. As Christmas approaches, will the holiday magic help her find the right diary-and the right man-to make her Christmas season truly unforgettable? [See Full IMDB Page](https://www.imdb.com/title/tt34006829/?ref_=fn_t_1)       
+              
+**🎬 Letterboxd Review:** I actually really enjoyed this film. I thought the premise was fun, and I could definitely see parts of myself in how Marie acts. I really enjoyed the humor in the film. I like the family dynamic between Marie and her mom and siblings. I loved Ben, Marie's brother.    
+
+I thought this film was Christmas-y without trying too hard. The atmosphere of the events, the decorations in the house, the ice-skating rink were all great.      
+
+I liked Andrew! I wish we got to see a little more of them together at the gala.        
+
+Were their cringey lines and silly parts? Yes. Would I consider watching it again? Actually, yes, yes, I would.         
+
+3.5 stars seems a little high, so I am going to go with 3. I think this film was a much needed breathe of fresh air from the last few that I have watched.               
+             
+**📼 Letterboxd Rating:** 2.8/5                     
+**🥤 IMDB Rating:** 5.9/10      
+**✨ My Rating:** 3 ⭐                  
+
+**🫣 Secondhand Embarrassment Level:** 1.5/5                    
+**🔄️ Would I watch again?:** ✅                 
+
+![Merry Missed Connection Poster](/assests/images/MerryMissedConnectionPoster.png)       
+
+**🎞️Total Duration Watched:** 1,719 Minutes     
 
 ----    
 Thanks for reading, and I appreciate any movie suggestions for the rest of the month!       
