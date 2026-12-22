@@ -660,6 +660,32 @@ Were their cringey lines and silly parts? Yes. Would I consider watching it agai
 
 **🎞️Total Duration Watched:** 1,719 Minutes     
 
+## Day 21: December 21st     
+**🎥 Movie:** Time for Us to Come Home for Christmas         
+**🗓️ Release Year:** 2020               
+**🍿 MPA Rating:** TV G             
+**⌚ Duration:** 83 Minutes    
+**📺 Where I Watched:** YouTube      
+                    
+**📝 IMDB Description:** Five guests are mysteriously invited to an inn to celebrate Christmas. With the help of the owner Ben, Sarah discovers that an event from the past may connect them and change their lives forever. [See Full IMDB Page](https://www.imdb.com/title/tt13169850/?ref_=nv_sr_srsg_0_tt_8_nm_0_in_0_q_time%20for%20us%20to%20come%20home%20for%20christmas)       
+              
+**🎬 Letterboxd Review:** This movie was good. I think that some parts were a little rushed. I wanted to see a little bit more of Sarah and Ben. I felt like we didn't learn too much about Ben. I also wanted to learn more about some of the other side characters.           
+
+I know these films are short, but this one needed just a little bit more. I did think the premise was neat, but I felt the reveal of who sent the letters feel flat.      
+
+I did think the Snow Village was super cute! I loved the details of it. The snow looked ridiculously fake though.             
+             
+**📼 Letterboxd Rating:** 2.8/5               
+**🥤 IMDB Rating:** 7.0/10      
+**✨ My Rating:** 2.5 ⭐        
+
+**🫣 Secondhand Embarrassment Level:** 0.7/5            
+**🔄️ Would I watch again?:** ❌          
+
+![Time for Us to Come Home for Christmas Poster](/assests/images/TimeforUstoComeHomeforChristmasPoster.png)       
+
+**🎞️Total Duration Watched:** 1,802 Minutes        
+
 ----    
 Thanks for reading, and I appreciate any movie suggestions for the rest of the month!       
 
