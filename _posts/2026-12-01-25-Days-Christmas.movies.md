@@ -686,12 +686,123 @@ I did think the Snow Village was super cute! I loved the details of it. The snow
 
 **🎞️Total Duration Watched:** 1,802 Minutes        
 
+## Day 22: December 22nd   
+*My freebie non-Hallmark movie for my birthday ✨*  
+**🎥 Movie:** Snoopy Presents: 12 Days of Snoopy         
+**🗓️ Release Year:** 2026                 
+**🍿 MPA Rating:** TV G           
+**⌚ Duration:** 32 Minutes       
+**📺 Where I Watched:** Apple TV  
+                    
+**📝 IMDB Description:** The Peanuts kids are on their best behavior — but Snoopy has landed on Santa's naughty list. With just 12 days until Christmas, he sets out to prove he's not such a bad beagle after all, discovering along the way that the season is about more than gifts. [See Full IMDB Page](https://www.imdb.com/title/tt47791876/?ref_=nv_sr_srsg_0_tt_8_nm_0_in_0_q_Snoopy%20pres)       
+              
+**🎬 Letterboxd Review:** Snoopy is trying his best. He can’t help that he has such an active imagination.      
+
+We see Rerun!        
+
+“My faith in humanity is restored.”       
+“My faith in humanity is back on hold.”            
+             
+**📼 Letterboxd Rating:** 4.0/5               
+**🥤 IMDB Rating:** 7.2/10      
+**✨ My Rating:** 4.5 ⭐  
+
+**🫣 Secondhand Embarrassment Level:** NA/5         
+**🔄️ Would I watch again?:** ✅               
+
+![12 Days of Snoopy Poster](/assests/images/12DaysSnoopyPoster.png)       
+
+**🎞️Total Duration Watched:** 1,834 Minutes     
+
+## Day 23: December 23rd    
+**🎥 Movie:** A Christmas Reunion     
+**🗓️ Release Year:** 2015               
+**🍿 MPA Rating:** TV G             
+**⌚ Duration:** 86 Minutes   
+**📺 Where I Watched:** YouTube     
+                    
+**📝 IMDB Description:** A high-flying advertising executive returns to her hometown following the death of her aunt, whose dying wish was for her niece to re-open her bakery shop and host the town's 50th annual Christmas cookie contest. [See Full IMDB Page](https://www.imdb.com/title/tt5130174/?ref_=fn_t_1)       
+              
+**🎬 Letterboxd Review:** The acting was so awkward. It felt like some of them had never interacted with another human being before. It did have a few funny lines.           
+
+The plot was pretty standard and predictable. I wanted to see more things happen with the bully/lawyer guy.                                                                    
+
+Amy’s boss was wild. He was so unbelievably inconsiderate.            
+             
+**📼 Letterboxd Rating:** 2.7/5               
+**🥤 IMDB Rating:** 5.1/10      
+**✨ My Rating:** 1 ⭐  
+
+**🫣 Secondhand Embarrassment Level:** 1.5/5         
+**🔄️ Would I watch again?:** ❌          
+
+![A Christmas Reunion Poster](/assests/images/AChristmasReunionPoster.png)       
+
+**🎞️Total Duration Watched:** 1,920 Minutes      
+
+## Day 24: December 24th    
+**🎥 Movie:** Unwrapping Christmas: Tina's Miracle        
+**🗓️ Release Year:** 2024               
+**🍿 MPA Rating:** TV G         
+**⌚ Duration:** 84 Minutes   
+**📺 Where I Watched:** YouTube     
+                    
+**📝 IMDB Description:** Successful gift-wrapping shop owner Tina is in charge of planning this year's annual Christmas gala. But things begin to go awry when the gala faces cancellation due to a scrooge-like estate owner. [See Full IMDB Page](https://www.imdb.com/title/tt33551995/?ref_=fn_t_1)       
+              
+**🎬 Letterboxd Review:** This movie wasn’t bad. I liked her job of owning a gift-wrapping business. I felt like the MMC couldn’t really act. He just had the same monotone voice, and omg he talked sooooo slow sometimes.       
+
+The stupid motivational quotes throughout were annoying.         
+
+“I feel like Erin Brockovich on a quest for justice.”              
+             
+**📼 Letterboxd Rating:** 2.8/5               
+**🥤 IMDB Rating:** 6.1/10      
+**✨ My Rating:** 1 ⭐  
+
+**🫣 Secondhand Embarrassment Level:** 0.7/5         
+**🔄️ Would I watch again?:** ❌          
+
+![Unwrapping Christmas: Tina's Miracle Poster](/assests/images/UnwrappingChristmasTinaMiraclePoster.png)       
+
+**🎞️Total Duration Watched:** 2,004 Minutes     
+
+## Day 25: December 25th    
+**🎥 Movie:** Becoming Santa        
+**🗓️ Release Year:** 2015             
+**🍿 MPA Rating:** TV PG          
+**⌚ Duration:** 86 Minutes      
+**📺 Where I Watched:** Netflix      
+                    
+**📝 IMDB Description:** A woman brings her boyfriend home for Christmas to meet her parents, Santa and Mrs. Claus. He must decide if he's willing to continue their relationship after learning that he'd be next in line for Santa's job. [See Full IMDB Page](https://www.imdb.com/title/tt5171176/?ref_=fn_t_1)       
+              
+**🎬 Letterboxd Review:** Holly just needed to tell Connor!! You’re telling me these kids were impressed by a wooden toy dog??     
+
+All I could see for Jack Frost was the character Keefe in Righteous Gemstones.     
+
+“You have to tell him, sweetheart, before his head explodes.”             
+             
+**📼 Letterboxd Rating:** 2.2/5               
+**🥤 IMDB Rating:** 5.6/10      
+**✨ My Rating:** 1.5 ⭐  
+
+**🫣 Secondhand Embarrassment Level:** 0.7/5         
+**🔄️ Would I watch again?:** ❌          
+
+![Becoming Santa Poster](/assests/images/BecomingSantaPoster.png)       
+
+**🎞️Total Duration Watched:** 2,090 Minutes     
+
+----
+And with that, that wraps up the 25 days of Christmas Movies. I think as the month progressed I became more of a hater. There were a few hidden gems in here, but I think most of them just fell flat.      
+
+Overall I spent a grand total of 2,090 minutes or 34.83 hours or almost 1.5 days (1 day and 10.83 hours) watching these movies.     
+
 ----    
 Thanks for reading, and I appreciate any movie suggestions for the rest of the month!       
 
 Happy watching! 🍿   
 
-Until tomorrow,     
+Until next year,     
         
 ![Buddy the Elf waving Bye](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNnEyc3luangyb2J3MG1tbWxyZ3NwMHRpenk3bXd0NXhuNXU5YnZqZyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xUySTVNHpdACknfKuc/giphy.gif)               
 
