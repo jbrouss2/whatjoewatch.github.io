@@ -360,7 +360,7 @@ Taking away half a star bc of the no horse riding and the fast-moving man.
              
 **📼 Letterboxd Rating:** 2.6/5               
 **🥤 IMDB Rating:** 5.8/10      
-**✨ My Rating:** 1.4 ⭐     
+**✨ My Rating:** 1.5 ⭐     
 
 **🫣 Secondhand Embarrassment Level:** 1.2/5         
 **🔄️ Would I watch again?:** ❌          
@@ -793,9 +793,37 @@ All I could see for Jack Frost was the character Keefe in Righteous Gemstones.
 **🎞️Total Duration Watched:** 2,090 Minutes     
 
 ----
-And with that, that wraps up the 25 days of Christmas Movies. I think as the month progressed I became more of a hater. There were a few hidden gems in here, but I think most of them just fell flat.      
+## The Stats                     
+Total Hallmarkish Movies: **24**                     
+Total Movies: **25**                 
 
-Overall I spent a grand total of 2,090 minutes or 34.83 hours or almost 1.5 days (1 day and 10.83 hours) watching these movies.     
+⌚ Grand total of minutes: **2,090** minutes or **34.83** hours or almost **1.5** days (1 day and 10.83 hours)              
+
+✨ My Rating Counts:         
+- **2** 0.5       
+- **7** ⭐         
+- **4** ⭐.5           
+- **4** ⭐⭐         
+- **3** ⭐⭐.5          
+- **2** ⭐⭐⭐           
+- **1** ⭐⭐⭐.5           
+- **1** ⭐⭐⭐⭐         
+- **1** ⭐⭐⭐⭐.5 (Snoopy movie)     
+
+🫣 Average Secondhand Embarrasment: **1.1**         
+
+🔄️ Watch Again: **4**/**24**      
+
+📺 Where I watched:       
+- **1** Apple TV  
+- **2** HBO Max    
+- **2** Hulu   
+- **6** Netflix     
+- **2** Peacock    
+- **8** Prime Video  
+- **4** YouTube     
+
+And with that, that wraps up the 25 days of Christmas Movies. I think as the month progressed I became more of a hater. There were a few hidden gems in here, but I think most of them just fell flat.              
 
 ----    
 Thanks for reading, and I appreciate any movie suggestions for the rest of the month!       
