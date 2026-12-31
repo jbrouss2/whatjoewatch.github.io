@@ -800,28 +800,28 @@ Total Movies: **25**
 ⌚ Grand total of minutes: **2,090** minutes or **34.83** hours or almost **1.5** days (1 day and 10.83 hours)              
 
 ✨ My Rating Counts:         
-- **2** 0.5       
-- **7** ⭐         
-- **4** ⭐.5           
-- **4** ⭐⭐         
-- **3** ⭐⭐.5          
-- **2** ⭐⭐⭐           
-- **1** ⭐⭐⭐.5           
-- **1** ⭐⭐⭐⭐         
-- **1** ⭐⭐⭐⭐.5 (Snoopy movie)     
+**2** 0.5       
+**7** ⭐         
+**4** ⭐.5           
+**4** ⭐⭐         
+**3** ⭐⭐.5          
+**2** ⭐⭐⭐           
+**1** ⭐⭐⭐.5           
+**1** ⭐⭐⭐⭐         
+**1** ⭐⭐⭐⭐.5 (Snoopy movie)     
 
 🫣 Average Secondhand Embarrasment: **1.1**         
 
 🔄️ Watch Again: **4**/**24**      
 
 📺 Where I watched:       
-- **1** Apple TV  
-- **2** HBO Max    
-- **2** Hulu   
-- **6** Netflix     
-- **2** Peacock    
-- **8** Prime Video  
-- **4** YouTube     
+**1** Apple TV  
+**2** HBO Max    
+**2** Hulu   
+**6** Netflix     
+**2** Peacock    
+**8** Prime Video  
+**4** YouTube     
 
 And with that, that wraps up the 25 days of Christmas Movies. I think as the month progressed I became more of a hater. There were a few hidden gems in here, but I think most of them just fell flat.              
 
